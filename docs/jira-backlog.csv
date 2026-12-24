@@ -1,0 +1,38 @@
+Issue ID,Parent,Issue Type,Summary,Status,Labels
+1,,Epic,Requirements and design,To Do,weeks-1-4
+2,1,Story,Figma screen designs,Done,weeks-1-4
+3,1,Story,"Use case, ER, DFD and component diagrams",Done,weeks-1-4
+4,1,Story,Finalise clause list for the three document types,To Do,weeks-1-4
+5,1,Story,Define the clause rule format,To Do,weeks-1-4
+6,,Epic,Project setup,To Do,weeks-1-2
+7,6,Story,Create project structure,Done,weeks-1-2
+8,6,Story,Create database schema and migrations,Done,weeks-1-2
+9,6,Story,Create GitHub repository and push code,To Do,weeks-1-2
+10,6,Story,Set up Jira board,To Do,weeks-1-2
+11,,Epic,Authentication and user management,To Do,weeks-5-7
+12,11,Story,Register and log in with hashed passwords and JWT,To Do,weeks-5-7
+13,11,Story,"Role-based access for User, Lawyer, Admin",To Do,weeks-5-7
+14,11,Story,Admin can deactivate an account,To Do,weeks-5-7
+15,,Epic,Interview and rule engine,To Do,weeks-5-7
+16,15,Story,Build screens from Figma for the interview,To Do,weeks-5-7
+17,15,Story,Select clauses from answers,To Do,weeks-5-7
+18,15,Story,Live document preview,To Do,weeks-5-7
+19,15,Story,Unit tests for the rule engine,To Do,weeks-5-7
+20,,Epic,Bilingual generation and version history,To Do,weeks-9-10
+21,20,Story,Generate Nepali and English documents,To Do,weeks-9-10
+22,20,Story,Export to PDF,To Do,weeks-9-10
+23,20,Story,"Save, view and restore versions",To Do,weeks-9-10
+24,,Epic,AI template classifier,To Do,weeks-11-13
+25,24,Story,Collect labelled example descriptions,To Do,weeks-11-13
+26,24,Story,Train and serve the classifier,To Do,weeks-11-13
+27,24,Story,"User confirms recommendation, manual choice if confidence is low",To Do,weeks-11-13
+28,,Epic,Template builder,To Do,weeks-14-15
+29,28,Story,Lawyer can add and edit clause rules,To Do,weeks-14-15
+30,28,Story,Lawyer can retire a template,To Do,weeks-14-15
+31,,Epic,Testing and evaluation,To Do,weeks-16-18
+32,31,Story,Integration tests for assembled documents,To Do,weeks-16-18
+33,31,Story,"Classifier accuracy, top-3 and macro F1",To Do,weeks-16-18
+34,31,Story,Usability testing with consent,To Do,weeks-16-18
+35,,Epic,Final report and submission,To Do,weeks-19-22
+36,35,Story,Write final report,To Do,weeks-19-22
+37,35,Story,Final review and submission,To Do,weeks-19-22
